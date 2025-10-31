@@ -1,0 +1,6 @@
+﻿employee_id,name,dept,hire_date,terminate_date,base_salary_monthly,bank_name,bank_account,work_schedule_weekly_hours,pay_cycle
+E001,홍길동,R&D,2025-01-10,,4200000,KBank,123-45-67890,40,MONTHLY
+E002,김가은,Operations,2024-11-01,,3800000,Shinhan,110-234-567890,40,MONTHLY
+E003,박서준,Sales,2025-05-20,,3500000,KB,012-345-678901,40,MONTHLY
+E004,이수빈,Finance,2023-09-01,,4800000,Woori,1002-345-678901,40,MONTHLY
+E005,최민지,HR,2025-09-18,,3200000,NH,351-2345-678901,40,MONTHLY

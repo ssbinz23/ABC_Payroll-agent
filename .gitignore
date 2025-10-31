@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+
+# --- Virtual env ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Secrets ---
+.env
+.env.*
+*.secret
+secrets/
+
+# --- Data / outputs / artifacts ---
+data/
+generated/
+outputs/
+reports/
+*.pdf
+*.zip
+
+# --- Cache / IDE ---
+.cache/
+.streamlit/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
