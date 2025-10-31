@@ -1,0 +1,26 @@
+python-dotenv==1.0.1
+streamlit==1.39.0
+pandas==2.2.2
+numpy==1.26.4
+reportlab==4.2.2
+tabulate==0.9.0
+
+# LangChain set
+langchain==0.3.7
+langchain-core==0.3.15
+langgraph==0.3.0
+
+# LLM adaptor
+openai==1.55.3
+langchain-openai==0.2.4
+
+anthropic==0.37.0
+langchain-anthropic==0.2.1
+
+google-generativeai==0.7.2
+langchain-google-genai==2.0.0
+
+# RAG
+faiss-cpu==1.8.0.post1
+sentence-transformers==3.0.1
+tiktoken==0.7.0
